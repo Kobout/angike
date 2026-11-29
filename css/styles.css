@@ -14,9 +14,9 @@
   --line: #5E5550;
   --line-soft: #D6D0CA;
   --accent: #7A2433;
-  --footer: #3A1219;
-  --footer-text: #E6E1DB;
-  --footer-muted: #C9C0B8;
+  --footer: #FAF9F7;
+  --footer-text: #1A1A1A;
+  --footer-muted: #6B605A;
 
   --font-sans: 'Jost', system-ui, sans-serif;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
@@ -329,20 +329,20 @@ button { font-family: inherit; }
 .newsletter__msg { min-height: 1.4em; }
 
 /* ---------- Rodapé ---------- */
-.footer { background: var(--footer); color: var(--footer-text); padding: 48px 28px 32px; }
+.footer { background: var(--footer); color: var(--footer-text); padding: 48px 28px 32px; border-top: 1px solid var(--line-soft); }
 .footer__grid {
   max-width: var(--max); margin: 0 auto;
   display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px;
 }
 .footer__grid > * { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
 .footer a { color: var(--footer-text); text-decoration: none; }
-.footer a:hover { color: #fff; text-decoration: underline; }
+.footer a:hover { color: #000; text-decoration: underline; }
 .footer__logo { font-family: 'Moontime', 'Great Vibes', cursive; font-size: 40px; letter-spacing: 0; line-height: 1.1; }
 .footer__muted { margin: 0; font-size: 13px; line-height: 1.6; color: var(--footer-muted); }
 .footer__label { font-size: 11px; letter-spacing: .22em; color: var(--footer-muted); }
 .footer__bottom {
   max-width: var(--max); margin: 36px auto 0; padding-top: 20px;
-  border-top: 1px solid var(--line); font-size: 12px; color: var(--footer-muted);
+  border-top: 1px solid var(--line-soft); font-size: 12px; color: var(--footer-muted);
 }
 
 /* ---------- Menu lateral ---------- */
@@ -362,7 +362,7 @@ button { font-family: inherit; }
 @keyframes slide-in { from { transform: translateX(-100%); } }
 
 .drawer__top { display: flex; align-items: center; justify-content: space-between; padding: 24px 16px 20px 24px; }
-.drawer__logo { background: #fff; padding: 10px 18px; font-family: 'Moontime', 'Great Vibes', cursive; font-size: 34px; letter-spacing: 0; line-height: 1.1; }
+.drawer__logo { background: transparent; padding: 10px 0; font-family: 'Moontime', 'Great Vibes', cursive; font-size: 34px; letter-spacing: 0; line-height: 1.1; }
 
 .drawer__search {
   margin: 0 24px 24px; height: 48px;
@@ -642,3 +642,8 @@ a.media { text-decoration: none; }
 .products { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; margin: 0 auto; }
 @media (min-width: 900px) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 28px; } }
 #novidades .section__head { max-width: 900px; margin-left: auto; margin-right: auto; }
+
+/* ---------- ajustes: menu e sacola ---------- */
+.cart-badge { background: #1A1A1A; color: #fff; }
+.drawer__panel { background: #FAF9F7; }
+.drawer__search { background: #FAF9F7; }
