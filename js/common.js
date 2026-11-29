@@ -241,7 +241,7 @@
         <div class="footer__grid">
           <div>
             <div class="footer__logo">Angike</div>
-            <p class="footer__muted">[Uma frase curta sobre a marca.]</p>
+            <p class="footer__muted">Onde cada detalhe faz a diferença.</p>
           </div>
           <nav aria-label="Ajuda">
             <div class="footer__label">AJUDA</div>
