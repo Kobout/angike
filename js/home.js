@@ -7,7 +7,7 @@
 
   /* ---------- destaque (uma imagem só, sem carrossel) ---------- */
   const HERO = {
-    tone: '#6B1E2E',
+    tone: '#FAF9F7',
     img: 'img/banner-1.jpg',
     title: 'COLEÇÃO PRIMAVERA.',
     text: 'PEÇAS LEVES EM LINHO E ALGODÃO, FEITAS PARA OS DIAS QUENTES.',
@@ -229,28 +229,5 @@
       }
     });
   }
-
-  /* ---------- newsletter ---------- */
-  $('#newsletter-form').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const form = e.target;
-    const email = form.email.value.trim().toLowerCase();
-    const msg = $('#newsletter-msg');
-    const btn = $('button', form);
-    btn.disabled = true;
-    try {
-      if (sb) {
-        const { error } = await sb.from('newsletter').insert({ email });
-        if (error && error.code !== '23505') throw error; // 23505 = e-mail já cadastrado
-      }
-      msg.textContent = 'Pronto! Você vai receber nossas novidades.';
-      form.reset();
-    } catch (err) {
-      console.error(err);
-      msg.textContent = 'Não foi possível cadastrar agora. Tente de novo em alguns minutos.';
-    } finally {
-      btn.disabled = false;
-    }
-  });
 
 })();

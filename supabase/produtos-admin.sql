@@ -31,8 +31,8 @@ drop policy if exists "admin apaga fotos" on storage.objects;
 create policy "admin apaga fotos" on storage.objects for delete to authenticated
   using (bucket_id = 'produtos' and public.is_admin());
 
--- deixar só 1 produto na loja (os outros ficam ocultos, não são apagados,
+-- deixar só 2 produtos na loja (os outros ficam ocultos, não são apagados,
 -- porque podem estar em pedidos antigos). Você reativa pelo site, em EDITAR.
 update public.products
 set active = false
-where id <> (select id from public.products where active order by sort, created_at limit 1);
+where id not in (select id from public.products where active order by sort, created_at limit 2);
