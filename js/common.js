@@ -271,6 +271,7 @@
             <input id="menu-busca" type="search" name="q" placeholder="Buscar">
             <button type="submit" class="icon-btn" aria-label="Buscar">${ICON.search}</button>
           </form>
+          <a href="./" class="drawer__home">Início</a>
           <div class="drawer__group">
             <button class="drawer__item" id="btn-roupas" aria-expanded="false" aria-controls="sub-roupas">
               <span>Roupas</span>${ICON.chevron}

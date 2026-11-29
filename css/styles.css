@@ -647,3 +647,9 @@ a.media { text-decoration: none; }
 .cart-badge { background: #1A1A1A; color: #fff; }
 .drawer__panel { background: #FAF9F7; }
 .drawer__search { background: #FAF9F7; }
+.drawer__home {
+  height: 56px; display: flex; align-items: center; padding: 0 24px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 17px; font-weight: 300; color: var(--text); text-decoration: none;
+}
+.drawer__home + .drawer__group { border-top: 0; }
