@@ -72,6 +72,18 @@ button { font-family: inherit; }
 .btn--dark { background: var(--text); color: var(--surface); }
 .btn--dark:hover { background: var(--text-strong); }
 
+/* ---------- Fonte do logo (Moontime Script) ----------
+   Coloque o arquivo da fonte em fonts/ com um destes nomes.
+   Enquanto não houver arquivo, aparece a Great Vibes (parecida, grátis). */
+@font-face {
+  font-family: 'Moontime';
+  src: url('../fonts/moontime.woff2') format('woff2'),
+       url('../fonts/moontime.woff') format('woff'),
+       url('../fonts/moontime.otf') format('opentype'),
+       url('../fonts/moontime.ttf') format('truetype');
+  font-display: swap;
+}
+
 /* ---------- Marquee (texto correndo) ---------- */
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
@@ -153,7 +165,7 @@ button { font-family: inherit; }
 }
 
 .slide__placeholder {
-  position: absolute; inset: 120px 24px 230px;
+  position: absolute; inset: 150px 24px 230px;
   display: flex; align-items: center; justify-content: center;
   border: 1px dashed rgba(255,255,255,.55); border-radius: 4px;
   color: rgba(255,255,255,.85); font-size: 13px; letter-spacing: .12em;
@@ -192,9 +204,11 @@ button { font-family: inherit; }
   text-align: center; pointer-events: none;
   font-family: var(--font-serif);
 }
-.hero__est { font-size: 11px; letter-spacing: .2em; }
-.hero__est em { font-size: 18px; letter-spacing: 0; }
-.hero__club { font-size: 24px; letter-spacing: .1em; margin-top: 2px; }
+.hero__logo {
+  font-family: 'Moontime', 'Great Vibes', cursive;
+  font-weight: 400; font-size: clamp(56px, 12vw, 96px); line-height: 1.1;
+  letter-spacing: 0; color: #fff;
+}
 
 .hero__dots {
   position: absolute; left: 0; right: 0; bottom: 22px;

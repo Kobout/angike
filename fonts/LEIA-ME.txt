@@ -1,0 +1,10 @@
+Coloque aqui o arquivo da fonte Moontime Script (comprada/licenciada),
+renomeado para UM destes nomes:
+
+  moontime.woff2  (melhor)
+  moontime.woff
+  moontime.otf
+  moontime.ttf
+
+Depois: git add -A, git commit, git push.
+Sem o arquivo, o site usa a Great Vibes no lugar.
