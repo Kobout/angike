@@ -246,9 +246,7 @@
           <nav aria-label="Ajuda">
             <div class="footer__label">AJUDA</div>
             <a href="conta.html">Minha conta</a>
-            <a href="carrinho.html">Sacola</a>
             <a href="#">Trocas e devoluções</a>
-            <a href="#">Guia de tamanhos</a>
           </nav>
           <div>
             <div class="footer__label">CONTATO</div>
