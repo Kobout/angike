@@ -10,7 +10,6 @@
     tone: '#FAF9F7',
     img: 'img/banner-1.jpg',
     title: 'COLEÇÃO PRIMAVERA.',
-    text: 'PEÇAS LEVES EM LINHO E ALGODÃO, FEITAS PARA OS DIAS QUENTES.',
     link: '#novidades'
   };
 
@@ -25,7 +24,6 @@
       <div class="slide__shade"></div>
       <div class="slide__content">
         <div class="slide__title">${HERO.title}</div>
-        <p class="slide__text">${HERO.text}</p>
         <a class="slide__cta" href="${HERO.link}">VER AGORA</a>
       </div>`;
     const img = $('.slide__img', slide);
@@ -41,6 +39,7 @@
   ];
   const CAT_NAMES = Object.fromEntries(CATEGORIES);
   const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const MAX_VITRINE = 2; // quantos produtos aparecem na loja
   let admin = false;
   let allProducts = [];
 
@@ -61,6 +60,8 @@
     let list = allProducts;
     if (cat) list = list.filter((p) => p.category === cat);
     if (q) list = list.filter((p) => norm(p.name + ' ' + (p.description || '')).includes(norm(q)));
+    // clientes veem no máximo MAX_VITRINE produtos (os primeiros da lista); a conta admin vê todos
+    if (!admin) list = list.filter((p) => p.active !== false).slice(0, MAX_VITRINE);
 
     if (q) $('#products-title').textContent = `Busca: “${q}”`;
     else if (cat) $('#products-title').textContent = CAT_NAMES[cat] || 'Produtos';
