@@ -223,7 +223,7 @@
       </div>
       <header class="header">
         <div class="header__inner">
-          <a href="./" class="logo" aria-label="Angike — página inicial">Angike</a>
+          <a href="./" class="logo" aria-label="Angike — página inicial"><img src="img/logo-angike.png" alt="Angike"></a>
           <div class="header__actions">
             <button class="icon-btn" id="btn-search" aria-label="Buscar">${ICON.search}</button>
             <a class="icon-btn cart-btn" href="carrinho.html" aria-label="Sacola de compras">${ICON.bag}<span class="cart-badge" id="cart-count">0</span></a>
@@ -239,7 +239,7 @@
       <footer class="footer">
         <div class="footer__grid">
           <div>
-            <div class="footer__logo">Angike</div>
+            <div class="footer__logo"><img src="img/logo-angike.png" alt="Angike"></div>
             <p class="footer__muted">Onde cada detalhe faz a diferença.</p>
           </div>
           <nav aria-label="Ajuda">
@@ -260,7 +260,7 @@
         <div class="drawer__overlay" data-close-menu></div>
         <nav class="drawer__panel" aria-label="Menu principal">
           <div class="drawer__top">
-            <a href="./" class="drawer__logo">Angike</a>
+            <a href="./" class="drawer__logo"><img src="img/logo-angike.png" alt="Angike"></a>
             <button class="icon-btn" data-close-menu aria-label="Fechar menu">${ICON.close}</button>
           </div>
           <form class="drawer__search" role="search" action="index.html" method="get">

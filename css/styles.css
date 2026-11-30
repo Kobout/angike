@@ -653,3 +653,10 @@ a.media { text-decoration: none; }
   font-size: 17px; font-weight: 300; color: var(--text); text-decoration: none;
 }
 .drawer__home + .drawer__group { border-top: 0; }
+
+/* ---------- logo em imagem (img/logo-angike.png) ---------- */
+.logo img { display: block; height: 46px; width: auto; }
+.drawer__logo img { display: block; height: 46px; width: auto; }
+.footer__logo img { display: block; height: 60px; width: auto; }
+.hero__logo { margin: 0; line-height: 0; }
+.hero__logo img { display: inline-block; height: clamp(84px, 18vw, 140px); width: auto; }
