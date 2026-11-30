@@ -201,8 +201,7 @@
   };
 
   const CATEGORIES = [
-    ['', 'Ver tudo'], ['vestidos', 'Vestidos'], ['blusas', 'Blusas e camisas'], ['calcas', 'Calças'],
-    ['saias', 'Saias e shorts'], ['conjuntos', 'Conjuntos']
+    ['', 'Ver tudo'], ['blusas', 'Blusas e camisas'], ['saias', 'Saias e shorts']
   ];
 
   function renderLayout() {
