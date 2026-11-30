@@ -9,7 +9,7 @@
   const HERO = {
     tone: '#FAF9F7',
     img: 'img/banner-1.jpg',
-    title: 'COLEÇÃO PRIMAVERA.',
+    title: 'PEÇAS ALTO VERÃO.',
     link: '#novidades'
   };
 
